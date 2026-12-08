@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br><br>I am a Computer Science and an aspiring Full-Stack Developer. I focus on building practical software by combining a strong foundation in core computer science like Data Structures, Operating Systems, and Database Systems with modern development tools.<br><br>On the backend, I am actively building my skills in Python and Go to create efficient APIs and concurrent services, alongside my experience in Java. On the frontend, I work with HTML, CSS, and JavaScript to build functional user interfaces. I am currently looking to apply my knowledge to full-stack projects, write clean code, and collaborate with other developers.
+<br><br>I am a Computer Science student currently in third year and an aspiring Full-Stack Developer. I focus on building practical software by combining a strong foundation in core computer science like Data Structures, Operating Systems, and Database Systems with modern development tools.<br><br>On the backend, I am actively building my skills in Python and Go to create efficient APIs and concurrent services, alongside my experience in Java. On the frontend, I work with HTML, CSS, and JavaScript to build functional user interfaces. I am currently looking to apply my knowledge to full-stack projects, write clean code, and collaborate with other developers.
 
 
 ## 🌐 Socials:
